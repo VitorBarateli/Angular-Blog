@@ -1,0 +1,77 @@
+.container__menu-bar {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  height: 64px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.container__menu-bar__logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff6b9d, #ff4757);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-right: 32px;
+}
+
+.container__menu-bar > ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.container__menu-bar > ul > li {
+  margin-right: 0;
+  list-style: none;
+}
+
+.container__menu-bar__links {
+  gap: 28px;
+  flex: 1;
+}
+
+.container__menu-bar__links li a {
+  color: #888;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.container__menu-bar__links li a:hover {
+  color: #fff;
+}
+
+.container__menu-bar__links li a.active {
+  color: #fff;
+  font-weight: 700;
+}
+
+.container__menu-bar__socials {
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.container__menu-bar__socials li a {
+  color: #666;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.container__menu-bar__socials li a:hover {
+  color: #fff;
+}
