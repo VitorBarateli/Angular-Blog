@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { RouterLink } from "@angular/router";
 
 @Component({
@@ -8,8 +8,12 @@ import { RouterLink } from "@angular/router";
   styleUrl: './big-card.css',
 })
 export class BigCard {
-  photoCover = input<string>('');
-  cardTitle = input<string>('');
-  cardDescription = input<string>('');
-  id = input<string>('');
+  @Input()
+  photoCover:string =""
+  @Input()
+  cardTitle:string = ""
+  @Input()
+  cardDescription:string = ""
+  @Input()
+  id:string = ""
 }

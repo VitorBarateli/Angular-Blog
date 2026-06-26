@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { RouterLink } from "@angular/router";
 
 @Component({
@@ -8,7 +8,10 @@ import { RouterLink } from "@angular/router";
   styleUrl: './small-card.css',
 })
 export class SmallCard {
-  photoCover = input<string>('');
-  cardTitle = input<string>('');
-  id = input<string>('');
+  @Input()
+  photoCover:string =""
+  @Input()
+  cardTitle:string = ""
+  @Input()
+  id:string = ""
 }
